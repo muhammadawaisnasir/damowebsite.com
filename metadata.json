@@ -1,0 +1,6 @@
+{
+  "name": "Royal Jasmine Hotel",
+  "description": "Royal Jasmine Hotel in Samanabad Town, Lahore, Pakistan. Explore accommodation inquiries, verified location details, Google guest rating, and direct booking contact.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
